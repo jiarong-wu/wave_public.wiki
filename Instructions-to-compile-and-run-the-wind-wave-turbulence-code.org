@@ -1,0 +1,6 @@
+
+- Download the [[http://basilisk.fr/sandbox/jiarongw/windwave_turbulence/][source code]]
+
+- Download the Makefile [[http://basilisk.fr/sandbox/jiarongw/Makefile.parallel][for parallel runs]] or 
+- Compile by running ~make -f Makefile.parallel sourcecode~ (Do not include the ~.c~ suffix. If the source code is called ~wave.c~, the command is ~make -f Makefile.parallel wave~)
+
